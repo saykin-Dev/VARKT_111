@@ -55,5 +55,3 @@
 3. python autopilot.py - полёт в KSP. Мышь и клавиатуру не трогать до конца. Телеметрия пишется в out/ksp.csv.
 4. python measure_cds.py - считает по телеметрии коэффициент сопротивления ступеней и записывает в params.json.
 5. Снова python run_model.py и python compare.py out/model.csv out/ksp.csv - сравнение.
-
-Файлы out/ksp.csv, out/ksp_events.csv, out/model.csv и params.json нужны для сравнения модели с KSP.
